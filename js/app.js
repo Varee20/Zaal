@@ -1,40 +1,53 @@
 // ==========================================================
 // app.js - starts everything. Loaded last.
+// Every start-up step runs on its own, so if one of them has a problem the others still work
+// (and the problem is shown in a red box at the bottom, see js/errors.js).
 // ==========================================================
 
+function safe(name, fn) {
+  try {
+    fn();
+  } catch (e) {
+    console.error(name, e);
+    if (window.showAppError) window.showAppError(name + ': ' + (e && e.message ? e.message : e));
+  }
+}
+
 // Language first, so the first thing you see is already in the right language and direction
-applyI18n();
+safe('language', applyI18n);
 
 // Live parts that don't need saved data
-startDashboard();
-initUI(); // themed dropdowns, number boxes and icons (js/ui.js)
+safe('dashboard', startDashboard);
+safe('ui', initUI); // themed dropdowns, number boxes and icons (js/ui.js)
 
 // Button / input handlers
-initTasks();
-initCalendar();
-initSearch();
-initNavDrawer();
-initFocus();
-initNative();
-initScreenTime();
-initNotes();
-initWeather();
+safe('tasks', initTasks);
+safe('calendar', initCalendar);
+safe('search', initSearch);
+safe('menu', initNavDrawer);
+safe('focus', initFocus);
+safe('native', initNative);
+safe('screen time', initScreenTime);
+safe('notes', initNotes);
+safe('weather', initWeather);
 
 // Called after you pick another language in Settings: redraw everything that was built in code
 function onLanguageChanged() {
-  applyI18n();
-  navArrow();
-  renderTasks();
-  renderCal();
-  refreshDatePickers();
-  renderToday();
-  updateStats();
-  drawWeather();
-  focusRender();
-  refreshDndRow();
-  renderScreenTime();
-  refreshSettingsText();
-  scheduleNotifications(); // the reminder texts are in the new language too
+  safe('language', () => {
+    applyI18n();
+    navArrow();
+    renderTasks();
+    renderCal();
+    refreshDatePickers();
+    renderToday();
+    updateStats();
+    drawWeather();
+    focusRender();
+    refreshDndRow();
+    renderScreenTime();
+    refreshSettingsText();
+    scheduleNotifications(); // the reminder texts are in the new language too
+  });
 }
 
 // Load saved data, then draw the pages that use it
@@ -55,15 +68,15 @@ window.pc.loadData().then(d => {
   if (data.settings.lang && data.settings.lang !== LANG && LANGS[data.settings.lang]) setLanguage(data.settings.lang);
 
   data.tasks = data.tasks.map(normalizeTask);
-  refreshDatePickers();
-  renderTasks();
-  renderCal();
-  initSettings();
-  startToday();
-  startNotes();
-  startWeather();
-  startFocus();
-  startScreenTime();
-  startNotify();
-  navArrow();
+  safe('date pickers', refreshDatePickers);
+  safe('task list', renderTasks);
+  safe('calendar page', renderCal);
+  safe('settings', initSettings);
+  safe('home screen', startToday);
+  safe('notes', startNotes);
+  safe('weather', startWeather);
+  safe('focus', startFocus);
+  safe('screen time', startScreenTime);
+  safe('reminders', startNotify);
+  safe('menu arrow', navArrow);
 });

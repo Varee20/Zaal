@@ -1,4 +1,4 @@
-# Zaal Mini
+# Zaal for Android
 
 Zaal for your Android phone: a futuristic little command center for your day.
 Tasks, calendar, a one-tap focus mode with real Do Not Disturb, smart widgets on your dashboard **and your home screen**, reminders, phone-wide screen time and 8 languages, in the same look as Zaal v0.3.0.
@@ -9,7 +9,7 @@ Tasks, calendar, a one-tap focus mode with real Do Not Disturb, smart widgets on
 
 ## What's new in v0.1.0
 
-- **Zaal Mini is born.** A phone version of Zaal, on its own branch (`Zaal-mini`) with its own app name and its own saved data. Everything that only makes sense on a PC is gone: the AI center, the lock / sleep / restart buttons, CPU / GPU / temperature, fans and drives.
+- **Zaal for Android is born.** A phone version of Zaal, on its own branch (`Zaal-mini`) with its own app name and its own saved data. Everything that only makes sense on a PC is gone: the AI center, the lock / sleep / restart buttons, CPU / GPU / temperature, fans and drives.
 - **Pull-out menu drawer.** Tap the menu button, tap or drag the little tab on the screen edge, or swipe it out. It follows your finger. In Persian and Arabic it comes from the right.
 - **Focus tab (new).** One tap on **Start focus** starts a work session (pomodoro: 25 min focus, 5 min break, both adjustable) and turns on **focus mode**. Reminders that are not critical are held until the session ends, and **High-priority tasks still get through**. On the phone it also switches on Android's **Do Not Disturb** (priority only) for the session and switches it back off when the session ends, even if the app was closed. The timer survives closing the app. Sessions, focused minutes and your streak are counted.
 - **Smart widgets, in the app and on your home screen.**
@@ -17,7 +17,7 @@ Tasks, calendar, a one-tap focus mode with real Do Not Disturb, smart widgets on
   - *On the Android home screen:* three real widgets. **Small (2x2)**: streak + next task. **Medium (4x2)**: next three tasks. **Large (4x4)**: schedule, next tasks, progress rings and streak. They update whenever your data changes. Tap one to open the app.
 - **Swipe actions everywhere.** On tasks, calendar events and the widgets: swipe toward the end of the row to **finish** a task (or reopen it); swipe the other way to open **Snooze (+1 hour)**, **Tomorrow (reschedule)** and **Priority (cycles Low / Medium / High)**. Your own events get Snooze, Tomorrow and Delete.
 - **Reminders (notifications).** Tasks with a deadline and events with a time get a reminder N minutes before (you choose, or only at the time) and again when they are due. Optional **morning summary** at 8:00. A "focus session is over" notification. High-priority tasks use a separate "Critical reminders" channel that asks to get through Do Not Disturb. A "Send a test notification" button in Settings.
-- **Screen time tab (new).** Today's total, the last 7 days as bars, the daily average and where the time went. Two sources: **Zaal Mini** (time inside this app) and, once you allow Usage access, **All apps** (phone-wide, with your most used apps today).
+- **Screen time tab (new).** Today's total, the last 7 days as bars, the daily average and where the time went. Two sources: **Zaal** (time inside this app) and, once you allow Usage access, **All apps** (phone-wide, with your most used apps today).
 - **Language chooser.** English (default), **Persian (فارسی)**, Arabic (العربية), Turkish, Russian, Spanish, French and German. Persian and Arabic switch the whole layout to right-to-left, and months and weekdays follow the language (Persian and Islamic month names in Persian / Arabic script).
 - **Phone layout.** One column, phone-sized cards and pickers, safe areas for the status bar.
 
@@ -49,11 +49,15 @@ If a build fails, open the failed run, copy the red error and send it over.
 
 Everything works without the two special permissions; you just don't get Do Not Disturb or all-apps screen time.
 
-If **High-priority** reminders are still silenced during focus on your phone, open Android Settings > Apps > Zaal Mini > Notifications > **Critical reminders** and turn on **Override Do Not Disturb**. Some Android versions and phone makers need that switch.
+**If Android won't let you switch a permission on:** apps installed from a downloaded `.apk` (not from the Play Store) can be marked "restricted" on Android 13 and newer. Open Android Settings > Apps > Zaal, tap the three dots in the top-right corner and choose **Allow restricted settings**. Then try the permission again.
+
+**If something looks broken:** the app shows a red box at the bottom of the screen with the error. Tap it to dismiss it, and send the text to whoever maintains the app.
+
+If **High-priority** reminders are still silenced during focus on your phone, open Android Settings > Apps > Zaal > Notifications > **Critical reminders** and turn on **Override Do Not Disturb**. Some Android versions and phone makers need that switch.
 
 ### Home screen widgets
 
-Long-press an empty spot on your home screen > **Widgets** > **Zaal Mini** and pick a size. They fill in the first time the app has opened and synced.
+Long-press an empty spot on your home screen > **Widgets** > **Zaal** and pick a size. They fill in the first time the app has opened and synced.
 
 ---
 
@@ -65,7 +69,7 @@ Long-press an empty spot on your home screen > **Widgets** > **Zaal Mini** and p
 | Tasks | Deadline (date + time), priority, category, subtasks, edit, swipe actions |
 | Calendar | American, Persian or Islamic months, holidays, events, task deadlines |
 | Focus | One-tap focus mode + pomodoro, silences non-critical reminders and the phone |
-| Screen time | Time inside Zaal Mini, or phone-wide |
+| Screen time | Time inside Zaal, or phone-wide |
 | Settings | Theme and your own color, dark / light / system, language, calendar, widgets, notifications |
 
 ---
@@ -76,7 +80,7 @@ Long-press an empty spot on your home screen > **Widgets** > **Zaal Mini** and p
 npm start
 ```
 
-This opens Zaal Mini in a **phone-sized window**. It is only a preview shell (`main.js`): the real phone app is made from the same `index.html`, `css` and `js` folders. Data is saved inside the app (browser storage), separate from desktop Zaal. You can also open `index.html` in Chrome and press F12, then Ctrl+Shift+M for phone emulation.
+This opens Zaal in a **phone-sized window**. It is only a preview shell (`main.js`): the real phone app is made from the same `index.html`, `css` and `js` folders. Data is saved inside the app (browser storage), separate from desktop Zaal. You can also open `index.html` in Chrome and press F12, then Ctrl+Shift+M for phone emulation.
 
 | | PC preview | Phone app |
 |---|---|---|
@@ -92,7 +96,7 @@ This opens Zaal Mini in a **phone-sized window**. It is only a preview shell (`m
 - **Translations** were written by an AI and may have awkward spots. Weather descriptions are grouped (clear, cloudy, rain, ...). Holiday names stay in English. Numbers stay 0-9 in every language.
 - **The installed APK is a debug build.** It is signed with a throwaway debug key, which is fine for installing on your own phone. A proper signed release (needed for the Play Store) comes later.
 - **Email tab and Notes tab** are not in v0.1.0 yet (the Quick note is still on the dashboard).
-- The app icon is drawn from the Zaal logo on Android 8 and newer; older Androids show the default icon.
+- The app icon is the silver phoenix from the desktop version (made from `Zaal.ico` during the build).
 
 ---
 

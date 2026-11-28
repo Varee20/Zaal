@@ -36,9 +36,9 @@ STR.en = {
   'focus.silenceHint': `High-priority tasks still get through. The rest arrive when the session ends.`, 'focus.work': `Focus`, 'focus.break': `Break`,
   'focus.sessions': `Sessions today`, 'focus.minutes': `Minutes focused`, 'focus.streak': `Day streak`, 'focus.length': `Focus length`, 'focus.breakLength': `Break length`,
   'focus.doneT': `Focus session done`, 'focus.doneB': `Take a break!`, 'focus.breakT': `Break is over`, 'focus.breakB': `Back to focus!`,
-  'st.title': `Screen time`, 'st.sub': `How long you spend inside Zaal Mini.`, 'st.today': `Today`, 'st.opens': `Opened {n} times today`, 'st.yesterday': `Yesterday: {t}`,
+  'st.title': `Screen time`, 'st.sub': `How long you spend inside Zaal.`, 'st.today': `Today`, 'st.opens': `Opened {n} times today`, 'st.yesterday': `Yesterday: {t}`,
   'st.week': `Last 7 days`, 'st.where': `Where your time goes`, 'st.avg': `Daily average: {t}`,
-  'st.note': `This counts time inside Zaal Mini only. Phone-wide screen time needs an Android permission that is not added yet.`, 'st.none': `No data yet.`,
+  'st.note': `This counts time inside Zaal only. Phone-wide screen time needs an Android permission that is not added yet.`, 'st.none': `No data yet.`,
   'set.title': `Settings`, 'set.sub': `Make Zaal look and behave the way you like.`, 'set.customize': `Customize`, 'set.theme': `Theme`, 'set.mode': `Mode`,
   'mode.dark': `Dark`, 'mode.light': `Light`, 'mode.system': `Match system`, 'theme.custom': `Custom`, 'set.customNote': `Pick any color. Zaal adjusts it a little so text stays readable.`,
   'set.calendar': `Calendar`, 'set.defCal': `Default calendar`, 'cal.american': `American`, 'cal.persian': `Persian`, 'cal.islamic': `Islamic`, 'set.holidays': `Holidays`,
@@ -46,9 +46,9 @@ STR.en = {
   'set.language': `Language`, 'set.langHint': `Persian and Arabic switch the whole layout to right-to-left.`,
   'set.widgets': `Dashboard widgets`, 'set.widgetsHint': `Turn widgets on or off and pick a size.`, 'size.s': `S`, 'size.m': `M`, 'size.l': `L`,
   'set.notify': `Notifications`, 'n.on': `Task and event reminders`, 'n.before': `Remind me before`, 'n.atTime': `Only at the time`, 'n.minBefore': `{n} min before`,
-  'n.summary': `Morning summary`, 'n.summaryHint': `Every day at 8:00 AM`, 'n.test': `Send a test notification`, 'n.testT': `Zaal Mini`, 'n.testB': `Notifications are working.`,
-  'n.granted': `Allowed`, 'n.denied': `Blocked. Turn them on in your phone settings for Zaal Mini.`, 'n.prompt': `Not allowed yet`, 'n.unsupported': `This device cannot show notifications`,
-  'n.dueNow': `Due now`, 'n.dueIn': `Due in {n} min`, 'n.eventNow': `Starting now`, 'n.eventIn': `Starts in {n} min`, 'n.sumT': `Today in Zaal Mini`, 'n.sumB': `{t} tasks and {e} events today`, 'n.allow': `Allow notifications`
+  'n.summary': `Morning summary`, 'n.summaryHint': `Every day at 8:00 AM`, 'n.test': `Send a test notification`, 'n.testT': `Zaal`, 'n.testB': `Notifications are working.`,
+  'n.granted': `Allowed`, 'n.denied': `Blocked. Turn them on in your phone settings for Zaal.`, 'n.prompt': `Not allowed yet`, 'n.unsupported': `This device cannot show notifications`,
+  'n.dueNow': `Due now`, 'n.dueIn': `Due in {n} min`, 'n.eventNow': `Starting now`, 'n.eventIn': `Starts in {n} min`, 'n.sumT': `Today in Zaal`, 'n.sumB': `{t} tasks and {e} events today`, 'n.allow': `Allow notifications`
 };
 
 STR.fa = {
@@ -80,9 +80,9 @@ STR.fa = {
   'focus.silenceHint': `وظایف با اولویت زیاد همچنان اعلان می‌دهند. بقیه بعد از پایان جلسه می‌رسند.`, 'focus.work': `تمرکز`, 'focus.break': `استراحت`,
   'focus.sessions': `جلسه‌های امروز`, 'focus.minutes': `دقیقه تمرکز`, 'focus.streak': `روز پیاپی`, 'focus.length': `مدت تمرکز`, 'focus.breakLength': `مدت استراحت`,
   'focus.doneT': `جلسه تمرکز تمام شد`, 'focus.doneB': `کمی استراحت کنید!`, 'focus.breakT': `استراحت تمام شد`, 'focus.breakB': `به تمرکز برگردید!`,
-  'st.title': `زمان صفحه`, 'st.sub': `مدت زمانی که داخل Zaal Mini می‌گذرانید.`, 'st.today': `امروز`, 'st.opens': `امروز {n} بار باز شد`, 'st.yesterday': `دیروز: {t}`,
+  'st.title': `زمان صفحه`, 'st.sub': `مدت زمانی که داخل Zaal می‌گذرانید.`, 'st.today': `امروز`, 'st.opens': `امروز {n} بار باز شد`, 'st.yesterday': `دیروز: {t}`,
   'st.week': `7 روز گذشته`, 'st.where': `زمان شما کجا می‌رود`, 'st.avg': `میانگین روزانه: {t}`,
-  'st.note': `این فقط زمان داخل Zaal Mini را حساب می‌کند. زمان صفحه‌ی کل گوشی به یک مجوز اندروید نیاز دارد که هنوز اضافه نشده است.`, 'st.none': `هنوز داده‌ای نیست.`,
+  'st.note': `این فقط زمان داخل Zaal را حساب می‌کند. زمان صفحه‌ی کل گوشی به یک مجوز اندروید نیاز دارد که هنوز اضافه نشده است.`, 'st.none': `هنوز داده‌ای نیست.`,
   'set.title': `تنظیمات`, 'set.sub': `ظاهر و رفتار Zaal را مطابق میل خودتان تنظیم کنید.`, 'set.customize': `سفارشی‌سازی`, 'set.theme': `پوسته`, 'set.mode': `حالت`,
   'mode.dark': `تیره`, 'mode.light': `روشن`, 'mode.system': `مطابق سیستم`, 'theme.custom': `دلخواه`, 'set.customNote': `هر رنگی را انتخاب کنید. Zaal کمی آن را تنظیم می‌کند تا متن خوانا بماند.`,
   'set.calendar': `تقویم`, 'set.defCal': `تقویم پیش‌فرض`, 'cal.american': `میلادی`, 'cal.persian': `شمسی`, 'cal.islamic': `قمری`, 'set.holidays': `تعطیلات`,
@@ -90,9 +90,9 @@ STR.fa = {
   'set.language': `زبان`, 'set.langHint': `فارسی و عربی کل چیدمان را راست‌به‌چپ می‌کنند.`,
   'set.widgets': `ویجت‌های داشبورد`, 'set.widgetsHint': `ویجت‌ها را روشن یا خاموش کنید و اندازه‌شان را انتخاب کنید.`, 'size.s': `ک`, 'size.m': `م`, 'size.l': `ب`,
   'set.notify': `اعلان‌ها`, 'n.on': `یادآوری وظایف و رویدادها`, 'n.before': `یادآوری قبل از`, 'n.atTime': `فقط در زمان مقرر`, 'n.minBefore': `{n} دقیقه قبل`,
-  'n.summary': `خلاصه‌ی صبحگاهی`, 'n.summaryHint': `هر روز ساعت 8:00 صبح`, 'n.test': `ارسال اعلان آزمایشی`, 'n.testT': `Zaal Mini`, 'n.testB': `اعلان‌ها کار می‌کنند.`,
-  'n.granted': `مجاز`, 'n.denied': `مسدود است. آن را در تنظیمات گوشی برای Zaal Mini روشن کنید.`, 'n.prompt': `هنوز اجازه داده نشده`, 'n.unsupported': `این دستگاه نمی‌تواند اعلان نشان دهد`,
-  'n.dueNow': `مهلت همین حالاست`, 'n.dueIn': `{n} دقیقه تا مهلت`, 'n.eventNow': `همین حالا شروع می‌شود`, 'n.eventIn': `{n} دقیقه تا شروع`, 'n.sumT': `امروز در Zaal Mini`, 'n.sumB': `{t} وظیفه و {e} رویداد برای امروز`, 'n.allow': `اجازه‌ی اعلان`
+  'n.summary': `خلاصه‌ی صبحگاهی`, 'n.summaryHint': `هر روز ساعت 8:00 صبح`, 'n.test': `ارسال اعلان آزمایشی`, 'n.testT': `Zaal`, 'n.testB': `اعلان‌ها کار می‌کنند.`,
+  'n.granted': `مجاز`, 'n.denied': `مسدود است. آن را در تنظیمات گوشی برای Zaal روشن کنید.`, 'n.prompt': `هنوز اجازه داده نشده`, 'n.unsupported': `این دستگاه نمی‌تواند اعلان نشان دهد`,
+  'n.dueNow': `مهلت همین حالاست`, 'n.dueIn': `{n} دقیقه تا مهلت`, 'n.eventNow': `همین حالا شروع می‌شود`, 'n.eventIn': `{n} دقیقه تا شروع`, 'n.sumT': `امروز در Zaal`, 'n.sumB': `{t} وظیفه و {e} رویداد برای امروز`, 'n.allow': `اجازه‌ی اعلان`
 };
 
 STR.ar = {
@@ -124,9 +124,9 @@ STR.ar = {
   'focus.silenceHint': `المهام ذات الأولوية العالية تصلك دائمًا. والباقي يصل عند انتهاء الجلسة.`, 'focus.work': `تركيز`, 'focus.break': `استراحة`,
   'focus.sessions': `جلسات اليوم`, 'focus.minutes': `دقائق التركيز`, 'focus.streak': `أيام متتالية`, 'focus.length': `مدة التركيز`, 'focus.breakLength': `مدة الاستراحة`,
   'focus.doneT': `انتهت جلسة التركيز`, 'focus.doneB': `خذ استراحة!`, 'focus.breakT': `انتهت الاستراحة`, 'focus.breakB': `لنعد إلى التركيز!`,
-  'st.title': `وقت الشاشة`, 'st.sub': `المدة التي تقضيها داخل Zaal Mini.`, 'st.today': `اليوم`, 'st.opens': `فُتح {n} مرات اليوم`, 'st.yesterday': `أمس: {t}`,
+  'st.title': `وقت الشاشة`, 'st.sub': `المدة التي تقضيها داخل Zaal.`, 'st.today': `اليوم`, 'st.opens': `فُتح {n} مرات اليوم`, 'st.yesterday': `أمس: {t}`,
   'st.week': `آخر 7 أيام`, 'st.where': `أين يذهب وقتك`, 'st.avg': `المتوسط اليومي: {t}`,
-  'st.note': `يحتسب هذا الوقت داخل Zaal Mini فقط. وقت الشاشة لكامل الهاتف يحتاج إلى إذن أندرويد لم يُضف بعد.`, 'st.none': `لا توجد بيانات بعد.`,
+  'st.note': `يحتسب هذا الوقت داخل Zaal فقط. وقت الشاشة لكامل الهاتف يحتاج إلى إذن أندرويد لم يُضف بعد.`, 'st.none': `لا توجد بيانات بعد.`,
   'set.title': `الإعدادات`, 'set.sub': `اجعل Zaal يبدو ويعمل كما تحب.`, 'set.customize': `التخصيص`, 'set.theme': `السمة`, 'set.mode': `الوضع`,
   'mode.dark': `داكن`, 'mode.light': `فاتح`, 'mode.system': `مثل النظام`, 'theme.custom': `مخصص`, 'set.customNote': `اختر أي لون. يعدّله Zaal قليلًا ليبقى النص مقروءًا.`,
   'set.calendar': `التقويم`, 'set.defCal': `التقويم الافتراضي`, 'cal.american': `الميلادي`, 'cal.persian': `الفارسي`, 'cal.islamic': `الهجري`, 'set.holidays': `العطل`,
@@ -134,9 +134,9 @@ STR.ar = {
   'set.language': `اللغة`, 'set.langHint': `الفارسية والعربية تحوّلان التخطيط بالكامل من اليمين إلى اليسار.`,
   'set.widgets': `ودجات لوحة التحكم`, 'set.widgetsHint': `شغّل الودجات أو أوقفها واختر حجمها.`, 'size.s': `ص`, 'size.m': `م`, 'size.l': `ك`,
   'set.notify': `الإشعارات`, 'n.on': `تذكيرات المهام والأحداث`, 'n.before': `ذكّرني قبل`, 'n.atTime': `في الوقت المحدد فقط`, 'n.minBefore': `قبل {n} د`,
-  'n.summary': `ملخص الصباح`, 'n.summaryHint': `كل يوم الساعة 8:00 صباحًا`, 'n.test': `إرسال إشعار تجريبي`, 'n.testT': `Zaal Mini`, 'n.testB': `الإشعارات تعمل.`,
-  'n.granted': `مسموح`, 'n.denied': `محظور. فعّله من إعدادات الهاتف لتطبيق Zaal Mini.`, 'n.prompt': `غير مسموح بعد`, 'n.unsupported': `لا يمكن لهذا الجهاز عرض الإشعارات`,
-  'n.dueNow': `الموعد الآن`, 'n.dueIn': `الموعد بعد {n} د`, 'n.eventNow': `يبدأ الآن`, 'n.eventIn': `يبدأ بعد {n} د`, 'n.sumT': `اليوم في Zaal Mini`, 'n.sumB': `{t} مهام و{e} أحداث اليوم`, 'n.allow': `السماح بالإشعارات`
+  'n.summary': `ملخص الصباح`, 'n.summaryHint': `كل يوم الساعة 8:00 صباحًا`, 'n.test': `إرسال إشعار تجريبي`, 'n.testT': `Zaal`, 'n.testB': `الإشعارات تعمل.`,
+  'n.granted': `مسموح`, 'n.denied': `محظور. فعّله من إعدادات الهاتف لتطبيق Zaal.`, 'n.prompt': `غير مسموح بعد`, 'n.unsupported': `لا يمكن لهذا الجهاز عرض الإشعارات`,
+  'n.dueNow': `الموعد الآن`, 'n.dueIn': `الموعد بعد {n} د`, 'n.eventNow': `يبدأ الآن`, 'n.eventIn': `يبدأ بعد {n} د`, 'n.sumT': `اليوم في Zaal`, 'n.sumB': `{t} مهام و{e} أحداث اليوم`, 'n.allow': `السماح بالإشعارات`
 };
 
 STR.tr = {
@@ -168,9 +168,9 @@ STR.tr = {
   'focus.silenceHint': `Yüksek öncelikli görevler yine de ulaşır. Diğerleri oturum bitince gelir.`, 'focus.work': `Odak`, 'focus.break': `Mola`,
   'focus.sessions': `Bugünkü oturumlar`, 'focus.minutes': `Odaklanılan dakika`, 'focus.streak': `Günlük seri`, 'focus.length': `Odak süresi`, 'focus.breakLength': `Mola süresi`,
   'focus.doneT': `Odak oturumu bitti`, 'focus.doneB': `Mola ver!`, 'focus.breakT': `Mola bitti`, 'focus.breakB': `Odaklanma zamanı!`,
-  'st.title': `Ekran süresi`, 'st.sub': `Zaal Mini içinde geçirdiğin süre.`, 'st.today': `Bugün`, 'st.opens': `Bugün {n} kez açıldı`, 'st.yesterday': `Dün: {t}`,
+  'st.title': `Ekran süresi`, 'st.sub': `Zaal içinde geçirdiğin süre.`, 'st.today': `Bugün`, 'st.opens': `Bugün {n} kez açıldı`, 'st.yesterday': `Dün: {t}`,
   'st.week': `Son 7 gün`, 'st.where': `Zamanın nereye gidiyor`, 'st.avg': `Günlük ortalama: {t}`,
-  'st.note': `Bu yalnızca Zaal Mini içinde geçen süreyi sayar. Telefonun tamamı için ekran süresi henüz eklenmemiş bir Android izni gerektirir.`, 'st.none': `Henüz veri yok.`,
+  'st.note': `Bu yalnızca Zaal içinde geçen süreyi sayar. Telefonun tamamı için ekran süresi henüz eklenmemiş bir Android izni gerektirir.`, 'st.none': `Henüz veri yok.`,
   'set.title': `Ayarlar`, 'set.sub': `Zaal'ı istediğin gibi görünüp çalışacak şekilde ayarla.`, 'set.customize': `Özelleştir`, 'set.theme': `Tema`, 'set.mode': `Mod`,
   'mode.dark': `Koyu`, 'mode.light': `Açık`, 'mode.system': `Sistemi izle`, 'theme.custom': `Özel`, 'set.customNote': `İstediğin rengi seç. Zaal, yazı okunaklı kalsın diye onu biraz ayarlar.`,
   'set.calendar': `Takvim`, 'set.defCal': `Varsayılan takvim`, 'cal.american': `Miladi`, 'cal.persian': `Farsi`, 'cal.islamic': `Hicri`, 'set.holidays': `Tatiller`,
@@ -178,9 +178,9 @@ STR.tr = {
   'set.language': `Dil`, 'set.langHint': `Farsça ve Arapça tüm düzeni sağdan sola çevirir.`,
   'set.widgets': `Pano araçları`, 'set.widgetsHint': `Araçları aç ya da kapat ve boyut seç.`, 'size.s': `K`, 'size.m': `O`, 'size.l': `B`,
   'set.notify': `Bildirimler`, 'n.on': `Görev ve etkinlik hatırlatmaları`, 'n.before': `Şundan önce hatırlat`, 'n.atTime': `Yalnızca vaktinde`, 'n.minBefore': `{n} dk önce`,
-  'n.summary': `Sabah özeti`, 'n.summaryHint': `Her gün 08:00`, 'n.test': `Test bildirimi gönder`, 'n.testT': `Zaal Mini`, 'n.testB': `Bildirimler çalışıyor.`,
-  'n.granted': `İzin verildi`, 'n.denied': `Engellendi. Telefon ayarlarından Zaal Mini için aç.`, 'n.prompt': `Henüz izin verilmedi`, 'n.unsupported': `Bu cihaz bildirim gösteremiyor`,
-  'n.dueNow': `Süre doldu`, 'n.dueIn': `{n} dk içinde son`, 'n.eventNow': `Şimdi başlıyor`, 'n.eventIn': `{n} dk içinde başlıyor`, 'n.sumT': `Bugün Zaal Mini'de`, 'n.sumB': `Bugün {t} görev ve {e} etkinlik`, 'n.allow': `Bildirimlere izin ver`
+  'n.summary': `Sabah özeti`, 'n.summaryHint': `Her gün 08:00`, 'n.test': `Test bildirimi gönder`, 'n.testT': `Zaal`, 'n.testB': `Bildirimler çalışıyor.`,
+  'n.granted': `İzin verildi`, 'n.denied': `Engellendi. Telefon ayarlarından Zaal için aç.`, 'n.prompt': `Henüz izin verilmedi`, 'n.unsupported': `Bu cihaz bildirim gösteremiyor`,
+  'n.dueNow': `Süre doldu`, 'n.dueIn': `{n} dk içinde son`, 'n.eventNow': `Şimdi başlıyor`, 'n.eventIn': `{n} dk içinde başlıyor`, 'n.sumT': `Bugün Zaal'de`, 'n.sumB': `Bugün {t} görev ve {e} etkinlik`, 'n.allow': `Bildirimlere izin ver`
 };
 
 STR.ru = {
@@ -212,9 +212,9 @@ STR.ru = {
   'focus.silenceHint': `Задачи с высоким приоритетом всё равно придут. Остальные придут после конца сессии.`, 'focus.work': `Фокус`, 'focus.break': `Перерыв`,
   'focus.sessions': `Сессий сегодня`, 'focus.minutes': `Минут фокуса`, 'focus.streak': `Дней подряд`, 'focus.length': `Длительность фокуса`, 'focus.breakLength': `Длительность перерыва`,
   'focus.doneT': `Сессия фокуса завершена`, 'focus.doneB': `Сделайте перерыв!`, 'focus.breakT': `Перерыв закончился`, 'focus.breakB': `Пора вернуться к фокусу!`,
-  'st.title': `Экранное время`, 'st.sub': `Сколько времени вы проводите в Zaal Mini.`, 'st.today': `Сегодня`, 'st.opens': `Открыто раз сегодня: {n}`, 'st.yesterday': `Вчера: {t}`,
+  'st.title': `Экранное время`, 'st.sub': `Сколько времени вы проводите в Zaal.`, 'st.today': `Сегодня`, 'st.opens': `Открыто раз сегодня: {n}`, 'st.yesterday': `Вчера: {t}`,
   'st.week': `Последние 7 дней`, 'st.where': `Куда уходит время`, 'st.avg': `В среднем за день: {t}`,
-  'st.note': `Считается только время внутри Zaal Mini. Для экранного времени всего телефона нужно разрешение Android, которое ещё не добавлено.`, 'st.none': `Данных пока нет.`,
+  'st.note': `Считается только время внутри Zaal. Для экранного времени всего телефона нужно разрешение Android, которое ещё не добавлено.`, 'st.none': `Данных пока нет.`,
   'set.title': `Настройки`, 'set.sub': `Настройте внешний вид и поведение Zaal под себя.`, 'set.customize': `Оформление`, 'set.theme': `Тема`, 'set.mode': `Режим`,
   'mode.dark': `Тёмный`, 'mode.light': `Светлый`, 'mode.system': `Как в системе`, 'theme.custom': `Свой цвет`, 'set.customNote': `Выберите любой цвет. Zaal немного подстроит его, чтобы текст читался.`,
   'set.calendar': `Календарь`, 'set.defCal': `Календарь по умолчанию`, 'cal.american': `Григорианский`, 'cal.persian': `Персидский`, 'cal.islamic': `Исламский`, 'set.holidays': `Праздники`,
@@ -222,9 +222,9 @@ STR.ru = {
   'set.language': `Язык`, 'set.langHint': `Персидский и арабский переключают весь интерфейс справа налево.`,
   'set.widgets': `Виджеты главной`, 'set.widgetsHint': `Включайте и выключайте виджеты и выбирайте размер.`, 'size.s': `S`, 'size.m': `M`, 'size.l': `L`,
   'set.notify': `Уведомления`, 'n.on': `Напоминания о задачах и событиях`, 'n.before': `Напоминать за`, 'n.atTime': `Только в назначенное время`, 'n.minBefore': `{n} мин`,
-  'n.summary': `Утренняя сводка`, 'n.summaryHint': `Каждый день в 8:00`, 'n.test': `Отправить тестовое уведомление`, 'n.testT': `Zaal Mini`, 'n.testB': `Уведомления работают.`,
-  'n.granted': `Разрешено`, 'n.denied': `Заблокировано. Включите их в настройках телефона для Zaal Mini.`, 'n.prompt': `Ещё не разрешено`, 'n.unsupported': `Это устройство не может показывать уведомления`,
-  'n.dueNow': `Срок наступил`, 'n.dueIn': `Срок через {n} мин`, 'n.eventNow': `Начинается сейчас`, 'n.eventIn': `Начало через {n} мин`, 'n.sumT': `Сегодня в Zaal Mini`, 'n.sumB': `Задач: {t}, событий: {e}`, 'n.allow': `Разрешить уведомления`
+  'n.summary': `Утренняя сводка`, 'n.summaryHint': `Каждый день в 8:00`, 'n.test': `Отправить тестовое уведомление`, 'n.testT': `Zaal`, 'n.testB': `Уведомления работают.`,
+  'n.granted': `Разрешено`, 'n.denied': `Заблокировано. Включите их в настройках телефона для Zaal.`, 'n.prompt': `Ещё не разрешено`, 'n.unsupported': `Это устройство не может показывать уведомления`,
+  'n.dueNow': `Срок наступил`, 'n.dueIn': `Срок через {n} мин`, 'n.eventNow': `Начинается сейчас`, 'n.eventIn': `Начало через {n} мин`, 'n.sumT': `Сегодня в Zaal`, 'n.sumB': `Задач: {t}, событий: {e}`, 'n.allow': `Разрешить уведомления`
 };
 
 STR.es = {
@@ -256,9 +256,9 @@ STR.es = {
   'focus.silenceHint': `Las tareas de prioridad alta siguen llegando. Las demás llegan al terminar la sesión.`, 'focus.work': `Enfoque`, 'focus.break': `Descanso`,
   'focus.sessions': `Sesiones de hoy`, 'focus.minutes': `Minutos de enfoque`, 'focus.streak': `Días de racha`, 'focus.length': `Duración del enfoque`, 'focus.breakLength': `Duración del descanso`,
   'focus.doneT': `Sesión de enfoque terminada`, 'focus.doneB': `¡Haz un descanso!`, 'focus.breakT': `El descanso terminó`, 'focus.breakB': `¡Vuelve al enfoque!`,
-  'st.title': `Tiempo de pantalla`, 'st.sub': `Cuánto tiempo pasas dentro de Zaal Mini.`, 'st.today': `Hoy`, 'st.opens': `Abierta {n} veces hoy`, 'st.yesterday': `Ayer: {t}`,
+  'st.title': `Tiempo de pantalla`, 'st.sub': `Cuánto tiempo pasas dentro de Zaal.`, 'st.today': `Hoy`, 'st.opens': `Abierta {n} veces hoy`, 'st.yesterday': `Ayer: {t}`,
   'st.week': `Últimos 7 días`, 'st.where': `En qué se va tu tiempo`, 'st.avg': `Media diaria: {t}`,
-  'st.note': `Esto solo cuenta el tiempo dentro de Zaal Mini. El tiempo de pantalla de todo el teléfono necesita un permiso de Android que aún no está añadido.`, 'st.none': `Aún no hay datos.`,
+  'st.note': `Esto solo cuenta el tiempo dentro de Zaal. El tiempo de pantalla de todo el teléfono necesita un permiso de Android que aún no está añadido.`, 'st.none': `Aún no hay datos.`,
   'set.title': `Ajustes`, 'set.sub': `Haz que Zaal se vea y funcione como te guste.`, 'set.customize': `Personalizar`, 'set.theme': `Tema`, 'set.mode': `Modo`,
   'mode.dark': `Oscuro`, 'mode.light': `Claro`, 'mode.system': `Según el sistema`, 'theme.custom': `Personalizado`, 'set.customNote': `Elige cualquier color. Zaal lo ajusta un poco para que el texto se lea bien.`,
   'set.calendar': `Calendario`, 'set.defCal': `Calendario predeterminado`, 'cal.american': `Gregoriano`, 'cal.persian': `Persa`, 'cal.islamic': `Islámico`, 'set.holidays': `Festivos`,
@@ -266,9 +266,9 @@ STR.es = {
   'set.language': `Idioma`, 'set.langHint': `El persa y el árabe cambian todo el diseño a derecha-izquierda.`,
   'set.widgets': `Widgets del panel`, 'set.widgetsHint': `Activa o desactiva los widgets y elige un tamaño.`, 'size.s': `S`, 'size.m': `M`, 'size.l': `L`,
   'set.notify': `Notificaciones`, 'n.on': `Recordatorios de tareas y eventos`, 'n.before': `Avisarme antes`, 'n.atTime': `Solo a la hora`, 'n.minBefore': `{n} min antes`,
-  'n.summary': `Resumen de la mañana`, 'n.summaryHint': `Cada día a las 8:00`, 'n.test': `Enviar notificación de prueba`, 'n.testT': `Zaal Mini`, 'n.testB': `Las notificaciones funcionan.`,
-  'n.granted': `Permitidas`, 'n.denied': `Bloqueadas. Actívalas en los ajustes del teléfono para Zaal Mini.`, 'n.prompt': `Aún sin permiso`, 'n.unsupported': `Este dispositivo no puede mostrar notificaciones`,
-  'n.dueNow': `Vence ahora`, 'n.dueIn': `Vence en {n} min`, 'n.eventNow': `Empieza ahora`, 'n.eventIn': `Empieza en {n} min`, 'n.sumT': `Hoy en Zaal Mini`, 'n.sumB': `{t} tareas y {e} eventos hoy`, 'n.allow': `Permitir notificaciones`
+  'n.summary': `Resumen de la mañana`, 'n.summaryHint': `Cada día a las 8:00`, 'n.test': `Enviar notificación de prueba`, 'n.testT': `Zaal`, 'n.testB': `Las notificaciones funcionan.`,
+  'n.granted': `Permitidas`, 'n.denied': `Bloqueadas. Actívalas en los ajustes del teléfono para Zaal.`, 'n.prompt': `Aún sin permiso`, 'n.unsupported': `Este dispositivo no puede mostrar notificaciones`,
+  'n.dueNow': `Vence ahora`, 'n.dueIn': `Vence en {n} min`, 'n.eventNow': `Empieza ahora`, 'n.eventIn': `Empieza en {n} min`, 'n.sumT': `Hoy en Zaal`, 'n.sumB': `{t} tareas y {e} eventos hoy`, 'n.allow': `Permitir notificaciones`
 };
 
 STR.fr = {
@@ -300,9 +300,9 @@ STR.fr = {
   'focus.silenceHint': `Les tâches à priorité haute passent quand même. Les autres arrivent à la fin de la session.`, 'focus.work': `Concentration`, 'focus.break': `Pause`,
   'focus.sessions': `Sessions aujourd'hui`, 'focus.minutes': `Minutes de concentration`, 'focus.streak': `Jours d'affilée`, 'focus.length': `Durée de concentration`, 'focus.breakLength': `Durée de la pause`,
   'focus.doneT': `Session de concentration terminée`, 'focus.doneB': `Faites une pause !`, 'focus.breakT': `La pause est finie`, 'focus.breakB': `Retour à la concentration !`,
-  'st.title': `Temps d'écran`, 'st.sub': `Le temps que vous passez dans Zaal Mini.`, 'st.today': `Aujourd'hui`, 'st.opens': `Ouverte {n} fois aujourd'hui`, 'st.yesterday': `Hier : {t}`,
+  'st.title': `Temps d'écran`, 'st.sub': `Le temps que vous passez dans Zaal.`, 'st.today': `Aujourd'hui`, 'st.opens': `Ouverte {n} fois aujourd'hui`, 'st.yesterday': `Hier : {t}`,
   'st.week': `7 derniers jours`, 'st.where': `Où passe votre temps`, 'st.avg': `Moyenne quotidienne : {t}`,
-  'st.note': `Cela ne compte que le temps passé dans Zaal Mini. Le temps d'écran de tout le téléphone demande une autorisation Android qui n'est pas encore ajoutée.`, 'st.none': `Pas encore de données.`,
+  'st.note': `Cela ne compte que le temps passé dans Zaal. Le temps d'écran de tout le téléphone demande une autorisation Android qui n'est pas encore ajoutée.`, 'st.none': `Pas encore de données.`,
   'set.title': `Réglages`, 'set.sub': `Réglez l'apparence et le comportement de Zaal à votre goût.`, 'set.customize': `Personnaliser`, 'set.theme': `Thème`, 'set.mode': `Mode`,
   'mode.dark': `Sombre`, 'mode.light': `Clair`, 'mode.system': `Suivre le système`, 'theme.custom': `Personnalisé`, 'set.customNote': `Choisissez n'importe quelle couleur. Zaal l'ajuste un peu pour que le texte reste lisible.`,
   'set.calendar': `Calendrier`, 'set.defCal': `Calendrier par défaut`, 'cal.american': `Grégorien`, 'cal.persian': `Persan`, 'cal.islamic': `Islamique`, 'set.holidays': `Jours fériés`,
@@ -310,9 +310,9 @@ STR.fr = {
   'set.language': `Langue`, 'set.langHint': `Le persan et l'arabe passent toute la mise en page de droite à gauche.`,
   'set.widgets': `Widgets du tableau de bord`, 'set.widgetsHint': `Activez ou désactivez les widgets et choisissez une taille.`, 'size.s': `S`, 'size.m': `M`, 'size.l': `L`,
   'set.notify': `Notifications`, 'n.on': `Rappels de tâches et d'événements`, 'n.before': `Me rappeler avant`, 'n.atTime': `Seulement à l'heure`, 'n.minBefore': `{n} min avant`,
-  'n.summary': `Résumé du matin`, 'n.summaryHint': `Chaque jour à 8 h 00`, 'n.test': `Envoyer une notification de test`, 'n.testT': `Zaal Mini`, 'n.testB': `Les notifications fonctionnent.`,
-  'n.granted': `Autorisées`, 'n.denied': `Bloquées. Activez-les dans les réglages du téléphone pour Zaal Mini.`, 'n.prompt': `Pas encore autorisées`, 'n.unsupported': `Cet appareil ne peut pas afficher de notifications`,
-  'n.dueNow': `Échéance maintenant`, 'n.dueIn': `Échéance dans {n} min`, 'n.eventNow': `Commence maintenant`, 'n.eventIn': `Commence dans {n} min`, 'n.sumT': `Aujourd'hui dans Zaal Mini`, 'n.sumB': `{t} tâches et {e} événements aujourd'hui`, 'n.allow': `Autoriser les notifications`
+  'n.summary': `Résumé du matin`, 'n.summaryHint': `Chaque jour à 8 h 00`, 'n.test': `Envoyer une notification de test`, 'n.testT': `Zaal`, 'n.testB': `Les notifications fonctionnent.`,
+  'n.granted': `Autorisées`, 'n.denied': `Bloquées. Activez-les dans les réglages du téléphone pour Zaal.`, 'n.prompt': `Pas encore autorisées`, 'n.unsupported': `Cet appareil ne peut pas afficher de notifications`,
+  'n.dueNow': `Échéance maintenant`, 'n.dueIn': `Échéance dans {n} min`, 'n.eventNow': `Commence maintenant`, 'n.eventIn': `Commence dans {n} min`, 'n.sumT': `Aujourd'hui dans Zaal`, 'n.sumB': `{t} tâches et {e} événements aujourd'hui`, 'n.allow': `Autoriser les notifications`
 };
 
 STR.de = {
@@ -344,9 +344,9 @@ STR.de = {
   'focus.silenceHint': `Aufgaben mit hoher Priorität kommen trotzdem durch. Der Rest kommt nach der Sitzung.`, 'focus.work': `Fokus`, 'focus.break': `Pause`,
   'focus.sessions': `Sitzungen heute`, 'focus.minutes': `Fokus-Minuten`, 'focus.streak': `Tage in Folge`, 'focus.length': `Fokusdauer`, 'focus.breakLength': `Pausendauer`,
   'focus.doneT': `Fokus-Sitzung beendet`, 'focus.doneB': `Mach eine Pause!`, 'focus.breakT': `Die Pause ist vorbei`, 'focus.breakB': `Zurück zum Fokus!`,
-  'st.title': `Bildschirmzeit`, 'st.sub': `Wie lange du in Zaal Mini verbringst.`, 'st.today': `Heute`, 'st.opens': `Heute {n}-mal geöffnet`, 'st.yesterday': `Gestern: {t}`,
+  'st.title': `Bildschirmzeit`, 'st.sub': `Wie lange du in Zaal verbringst.`, 'st.today': `Heute`, 'st.opens': `Heute {n}-mal geöffnet`, 'st.yesterday': `Gestern: {t}`,
   'st.week': `Letzte 7 Tage`, 'st.where': `Wohin deine Zeit geht`, 'st.avg': `Tagesdurchschnitt: {t}`,
-  'st.note': `Gezählt wird nur die Zeit in Zaal Mini. Die Bildschirmzeit des ganzen Handys braucht eine Android-Berechtigung, die noch nicht hinzugefügt ist.`, 'st.none': `Noch keine Daten.`,
+  'st.note': `Gezählt wird nur die Zeit in Zaal. Die Bildschirmzeit des ganzen Handys braucht eine Android-Berechtigung, die noch nicht hinzugefügt ist.`, 'st.none': `Noch keine Daten.`,
   'set.title': `Einstellungen`, 'set.sub': `Gestalte Zaal so, wie es dir gefällt.`, 'set.customize': `Anpassen`, 'set.theme': `Design`, 'set.mode': `Modus`,
   'mode.dark': `Dunkel`, 'mode.light': `Hell`, 'mode.system': `Wie System`, 'theme.custom': `Eigene`, 'set.customNote': `Wähle eine beliebige Farbe. Zaal passt sie leicht an, damit der Text lesbar bleibt.`,
   'set.calendar': `Kalender`, 'set.defCal': `Standardkalender`, 'cal.american': `Gregorianisch`, 'cal.persian': `Persisch`, 'cal.islamic': `Islamisch`, 'set.holidays': `Feiertage`,
@@ -354,7 +354,7 @@ STR.de = {
   'set.language': `Sprache`, 'set.langHint': `Persisch und Arabisch stellen das ganze Layout auf rechts-nach-links um.`,
   'set.widgets': `Widgets der Übersicht`, 'set.widgetsHint': `Widgets ein- oder ausschalten und eine Größe wählen.`, 'size.s': `S`, 'size.m': `M`, 'size.l': `L`,
   'set.notify': `Benachrichtigungen`, 'n.on': `Erinnerungen für Aufgaben und Termine`, 'n.before': `Erinnere mich vorher`, 'n.atTime': `Nur zur Uhrzeit`, 'n.minBefore': `{n} Min. vorher`,
-  'n.summary': `Morgenübersicht`, 'n.summaryHint': `Jeden Tag um 8:00 Uhr`, 'n.test': `Testbenachrichtigung senden`, 'n.testT': `Zaal Mini`, 'n.testB': `Benachrichtigungen funktionieren.`,
-  'n.granted': `Erlaubt`, 'n.denied': `Blockiert. Aktiviere sie in den Handy-Einstellungen für Zaal Mini.`, 'n.prompt': `Noch nicht erlaubt`, 'n.unsupported': `Dieses Gerät kann keine Benachrichtigungen anzeigen`,
-  'n.dueNow': `Jetzt fällig`, 'n.dueIn': `Fällig in {n} Min.`, 'n.eventNow': `Beginnt jetzt`, 'n.eventIn': `Beginnt in {n} Min.`, 'n.sumT': `Heute in Zaal Mini`, 'n.sumB': `{t} Aufgaben und {e} Termine heute`, 'n.allow': `Benachrichtigungen erlauben`
+  'n.summary': `Morgenübersicht`, 'n.summaryHint': `Jeden Tag um 8:00 Uhr`, 'n.test': `Testbenachrichtigung senden`, 'n.testT': `Zaal`, 'n.testB': `Benachrichtigungen funktionieren.`,
+  'n.granted': `Erlaubt`, 'n.denied': `Blockiert. Aktiviere sie in den Handy-Einstellungen für Zaal.`, 'n.prompt': `Noch nicht erlaubt`, 'n.unsupported': `Dieses Gerät kann keine Benachrichtigungen anzeigen`,
+  'n.dueNow': `Jetzt fällig`, 'n.dueIn': `Fällig in {n} Min.`, 'n.eventNow': `Beginnt jetzt`, 'n.eventIn': `Beginnt in {n} Min.`, 'n.sumT': `Heute in Zaal`, 'n.sumB': `{t} Aufgaben und {e} Termine heute`, 'n.allow': `Benachrichtigungen erlauben`
 };

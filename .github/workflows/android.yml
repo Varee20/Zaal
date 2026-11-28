@@ -1,4 +1,4 @@
-# Builds the Zaal Mini Android app (.apk) in the cloud. You don't need Android Studio on your PC.
+# Builds the Zaal Android app (.apk) in the cloud. You don't need Android Studio on your PC.
 #
 #  - Every push to the Zaal-mini branch builds an .apk and attaches it to the run as a download ("Artifacts" at the bottom of the run page).
 #  - Pushing a tag that starts with "mini-v" (for example mini-v0.1.0) also publishes it as a GitHub Release.
@@ -49,8 +49,17 @@ jobs:
       - name: Create the Android project
         run: npx cap add android
 
-      - name: Add Zaal Mini's native code (Do Not Disturb, screen time, widgets)
+      - name: Add Zaal's native code (Do Not Disturb, screen time, widgets)
         run: node scripts/patch-android.js
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Make the app icons from the desktop logo
+        run: |
+          pip install pillow
+          python scripts/make-android-icons.py
 
       - name: Sync Capacitor
         run: npx cap sync android
@@ -62,17 +71,17 @@ jobs:
           ./gradlew assembleDebug --no-daemon
 
       - name: Name the file
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk "Zaal-Mini-${{ github.ref_name }}.apk"
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk "Zaal-${{ github.ref_name }}.apk"
 
       - name: Keep the APK as a download
         uses: actions/upload-artifact@v4
         with:
-          name: Zaal-Mini-apk
-          path: Zaal-Mini-*.apk
+          name: Zaal-apk
+          path: Zaal-*.apk
 
       - name: Publish a GitHub Release
         if: startsWith(github.ref, 'refs/tags/mini-v')
         uses: softprops/action-gh-release@v2
         with:
-          files: Zaal-Mini-*.apk
+          files: Zaal-*.apk
           generate_release_notes: true

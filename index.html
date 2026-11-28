@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zaal Mini</title>
+<title>Zaal</title>
 <link rel="stylesheet" href="css/style.css">
+<script src="js/errors.js"></script>
 <script src="js/platform.js"></script>
 <script src="js/langs.js"></script>
 <script src="js/langs-native.js"></script>
@@ -16,10 +17,9 @@
 <!-- Menu drawer (pulls out from the left, or the right in Persian / Arabic) -->
 <nav id="nav">
   <div class="brand">
-    <div class="logo"><svg viewBox="0 0 32 32"><path d="M16 2.5l11 6.3v12.8L16 29.5 5 21.6V8.8z"/><path d="M11.5 11.5h9l-9 9h9"/></svg></div>
+    <div class="logo"><img src="Zaal.ico" alt=""></div>
     <div>
       <h1>ZAAL</h1>
-      <div class="tag">Mini</div>
     </div>
   </div>
 
@@ -227,13 +227,13 @@
   <section class="view" id="screen">
     <div class="page-h">
       <div class="page-t" data-i18n="st.title">Screen time</div>
-      <div class="page-s" data-i18n="st.sub">How long you spend inside Zaal Mini.</div>
+      <div class="page-s" data-i18n="st.sub">How long you spend inside Zaal.</div>
     </div>
 
-    <!-- Android only: switch between all apps and Zaal Mini, or allow Usage access -->
+    <!-- Android only: switch between all apps and Zaal, or allow Usage access -->
     <div class="chips st-src" id="st-src" hidden>
       <button class="chip on" id="st-src-phone" data-i18n="st.phone">All apps</button>
-      <button class="chip" id="st-src-app" data-i18n="st.app">Zaal Mini</button>
+      <button class="chip" id="st-src-app" data-i18n="st.app">Zaal</button>
     </div>
     <div class="panel st-allow" id="st-allow" hidden>
       <div class="muted" data-i18n="st.allowHint"></div>
@@ -353,6 +353,8 @@
 <script src="js/today.js"></script>
 <script src="js/screentime.js"></script>
 <script src="js/settings.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/notes.js"></script>
 <script src="js/navdrawer.js"></script>
 <script src="js/app.js"></script>
 </body>
