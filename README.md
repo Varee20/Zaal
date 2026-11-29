@@ -36,6 +36,8 @@ GitHub builds the app for you in the cloud. **You don't need Android Studio, Jav
    The `.apk` then appears under **Releases**. (Tags must start with `mini-v`. The desktop release workflow only reacts to tags that start with `v`.)
 3. Put the `.apk` on your phone and open it. Android asks you to allow installing from this source once.
 
+   If Android says **"App not installed"**, uninstall the old Zaal first (builds made before the fixed signing key was added used a different key each time). From then on every new build installs over the old one and keeps your data.
+
 If a build fails, open the failed run, copy the red error and send it over.
 
 ### What the app asks permission for

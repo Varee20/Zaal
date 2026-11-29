@@ -7,6 +7,7 @@
 //   3. copies native/res/*         -> layouts, widget settings, icons
 //   4. patches AndroidManifest.xml -> permissions, the three widgets, the Do Not Disturb receiver
 //   5. sets the app version from package.json
+//   6. signs the app with a fixed key (native/zaal-debug.keystore.b64) so new builds install over old ones
 // ==========================================================
 
 const fs = require('fs');
@@ -86,6 +87,27 @@ const gradlePath = path.join(root, 'android', 'app', 'build.gradle');
 let gradle = fs.readFileSync(gradlePath, 'utf8');
 gradle = gradle.replace(/versionName\s+"[^"]*"/, 'versionName "' + pkg.version + '"');
 gradle = gradle.replace(/versionCode\s+\d+/, 'versionCode ' + (parseInt(process.env.VERSION_CODE || '1', 10) || 1));
+
+// 6. A fixed signing key. Without it every build is signed with a new random key, and Android refuses to install a
+//    new build over the old one ("App not installed"). With it, each new .apk simply updates the app.
+fs.writeFileSync(
+  path.join(root, 'android', 'app', 'zaal-debug.keystore'),
+  Buffer.from(fs.readFileSync(path.join(root, 'native', 'zaal-debug.keystore.b64'), 'utf8').trim(), 'base64')
+);
+if (!gradle.includes('zaal-debug.keystore')) {
+  gradle = gradle.replace(/\nandroid \{/, [
+    '',
+    'android {',
+    '    signingConfigs {',
+    '        debug {',
+    "            storeFile file('zaal-debug.keystore')",
+    "            storePassword 'android'",
+    "            keyAlias 'androiddebugkey'",
+    "            keyPassword 'android'",
+    '        }',
+    '    }'
+  ].join('\n'));
+}
 fs.writeFileSync(gradlePath, gradle);
 
 console.log('Zaal Mini native code added to the Android project.');
